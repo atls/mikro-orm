@@ -1,6 +1,11 @@
 {
   "name": "@atls/mikro-orm-query-builder",
   "version": "0.0.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/mikro-orm.git",
+    "directory": "packages/mikro-orm-query-builder"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
